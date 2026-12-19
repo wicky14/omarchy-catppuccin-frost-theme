@@ -32,16 +32,19 @@ omarchy theme remove catppuccin-frost
   tooltip and polkit card are translucent, so Hyprland's blur shows the
   wallpaper through them.
 - Glassy windows: transparent terminals and windows with compositor blur.
-- Four still wallpapers, each with its own blurred bloom layered behind a sharp
-  focus artwork:
-  - **1-totoro** — lavender halo, orbs and rings with soot-sprite dots
-    (`#d8abf0`, `#cda5d5`, `#b191d3`).
-  - **2-waves** — mauve-to-blue wave echoes and bokeh following the artwork's
-    own left-to-right gradient (`#b8b3e6`, `#9fa9d8`, `#7395b9`).
-  - **3-blue-eye** — monochrome blue halo rings around the mandala and blue
-    bokeh (`#8abbe6`, `#6e93b6`, `#56708d`).
-  - **omarchy** — a blurred ghost of the wordmark plus pixel-block bokeh
-    (`#88b3f9`, `#92c0ff`, `#51668f`).
+- Four still wallpapers, each with blurred motif echoes derived from the
+  artwork itself layered around a sharp focus artwork:
+  - **1-totoro** — soft ghost Totoro silhouettes and fuzzy soot-sprite clusters
+    in lavender and purple (`#d8abf0`, `#cda5d5`, `#b191d3`).
+  - **2-waves** — mauve-to-blue wave-line echoes above and below the sharp wave
+    band, following the artwork's own left-to-right gradient (`#b8b3e6`,
+    `#9fa9d8`, `#7395b9`).
+  - **3-blue-eye** — radial blue light streaks bursting outward from the
+    mandala, in the artwork's monochrome blues (`#8abbe6`, `#6e93b6`,
+    `#56708d`).
+  - **omarchy** — soft pixel-block clusters on the wordmark's block grid plus
+    a blurred wordmark glow, in the logo blues (`#88b3f9`, `#92c0ff`,
+    `#51668f`).
 - Animated backgrounds: matching intros for `1-totoro`, `2-waves` and
   `3-blue-eye`, plus a looping `1-totoro`.
 
